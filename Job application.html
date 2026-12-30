@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Application Form</title>
+</head>
+<body>
+
+<h2>Job Application Form</h2>
+
+<form>
+
+    Full Name: <input type="text" name="name"><br>
+    Phone Number: <input type="tel" name="phone"><br>
+    Date of Birth: <input type="date" name="dob"><br>
+    Gender:<br>
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <input type="radio" name="gender" value="Other"> Other
+    <br>
+
+    Department:
+    <select name="department">
+        <option>CSE</option>
+        <option>ECE</option>
+        <option>EEE</option>
+        <option>Mechanical</option>
+        <option>Civil</option>
+    </select>
+    <br><br>
+
+    Job Role:
+    <select name="job">
+        <option>Web Developer</option>
+        <option>Software Engineer</option>
+        <option>Data Analyst</option>
+        <option>Cyber Security Analyst</option>
+        <option>Tester</option>
+    </select>
+    <br><br>
+
+    Skills:<br>
+    <input type="checkbox"> HTML
+    <input type="checkbox"> CSS
+    <input type="checkbox"> Java
+    <input type="checkbox"> Python
+    <input type="checkbox"> SQL
+    <br><br>
+
+    Upload CV: <input type="file" name="cv">
+    <br><br>
+    Email: <input type="email" name="email">
+    <br><br>
+
+    <input type="submit" value="Submit Application">
+
+    <input type="reset" value="Reset">
+
+</form>
+</body>
+</html>
